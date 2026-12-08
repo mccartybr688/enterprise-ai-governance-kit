@@ -1,0 +1,32 @@
+{
+  "_comment": "Made-up data (Contoso). Shaped like Microsoft Graph driveItem permission objects.",
+  "sites": [
+    {
+      "name": "HR Team",
+      "items": [
+        { "path": "Documents/Compensation/2027 salary bands.xlsx",
+          "permissions": [ { "roles": ["read"], "link": { "scope": "organization", "type": "view" } } ] },
+        { "path": "Documents/Policies/Employee handbook.pdf",
+          "permissions": [ { "roles": ["read"], "grantedToV2": { "siteGroup": { "displayName": "Everyone except external users" } } } ] },
+        { "path": "Documents/Investigations/Case 114.docx",
+          "permissions": [ { "roles": ["write"], "grantedToV2": { "user": { "displayName": "Jordan Lee" } } } ] }
+      ]
+    },
+    {
+      "name": "Finance",
+      "items": [
+        { "path": "Shared Documents/Board/Q4 forecast.pptx",
+          "permissions": [ { "roles": ["read"], "link": { "scope": "anonymous", "type": "view" } } ] },
+        { "path": "Shared Documents/AP/Vendor bank details.xlsx",
+          "permissions": [ { "roles": ["write"], "link": { "scope": "organization", "type": "edit" } } ] }
+      ]
+    },
+    {
+      "name": "IT Operations",
+      "items": [
+        { "path": "Runbooks/Onboarding.docx",
+          "permissions": [ { "roles": ["read"], "link": { "scope": "users", "type": "view" } } ] }
+      ]
+    }
+  ]
+}
